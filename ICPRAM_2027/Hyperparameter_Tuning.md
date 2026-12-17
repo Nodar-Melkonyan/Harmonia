@@ -55,8 +55,6 @@ Accuracy, mean ± SD over 20 splits.
 | LDA | 0.903 ± 0.013 | 0.903 ± 0.013 | 0.903 ± 0.013 |
 | Naive Bayes | 0.619 ± 0.175 | 0.863 ± 0.019 | 0.863 ± 0.019 |
 
-![Tuned algorithm comparison](algorithm_comparison_accuracy_tuned.png)
-
 - The **nested-CV column is the unbiased estimate**. The rerun column uses parameters selected on all the data and then tested on the same splits, so it is slightly optimistic.
 - Tuning mainly helped the classifiers whose defaults were poorly matched to the data: Naive Bayes (+0.244, the default was unstable on zero-inflated features), SVM, Logistic Regression and k-NN (about +0.02).
 - RF and Gradient Boosting gained about +0.002 and LDA nothing: their defaults were already near the optimum.
