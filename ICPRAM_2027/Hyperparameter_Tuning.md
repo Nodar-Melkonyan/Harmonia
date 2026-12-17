@@ -80,13 +80,3 @@ LogisticRegression(C=100, max_iter=1000, random_state=42)
 SVC(kernel="rbf", C=10, gamma=0.1, random_state=42)
 LinearDiscriminantAnalysis(solver="svd")
 ```
-
-Reproduce:
-
-```bash
-python tune_classifiers.py "<processed_dir>" --outer 20      # nested-CV tuning
-python compare_algorithms.py "<processed_dir>" --tuned       # comparison with tuned parameters
-python rf_classifier.py "<processed_dir>" --tuned            # Random Forest analysis
-```
-
-Limitations: the clusters were derived from the same 8 features, so accuracy measures how recoverable the clusters are, not their validity; repeated splits overlap, so p-values are descriptive.
